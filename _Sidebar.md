@@ -12,7 +12,9 @@
       * [Tableau de caractéristiques](https://github.com/VicSev/ilogprojet/wiki#tableau-de-caract%C3%A9ristiques)
   * [Recherche](https://github.com/VicSev/ilogprojet/wiki#recherche)
 * **[Documentation technique](https://github.com/VicSev/ilogprojet/wiki#documentation-technique)**
-
-
-
+  * [Import du fichier](https://github.com/VicSev/ilogprojet/wiki#import-du-fichier-1)
+  * [Dimensionnement](https://github.com/VicSev/ilogprojet/wiki#dimensionnement)
+  * [Proches voisins](https://github.com/VicSev/ilogprojet/wiki#proches-voisins)
+  * [Recherche](https://github.com/VicSev/ilogprojet/wiki#recherche-1)
+  * [Clic et souris](https://github.com/VicSev/ilogprojet/wiki#clic-et-souris)
 * **[Perspectives d'évolution](https://github.com/VicSev/ilogprojet/wiki#perspectives-d%C3%A9volution)**
