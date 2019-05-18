@@ -81,6 +81,18 @@ Une barre de recherche permet de sélectionner directement le point voulu, toujo
 
 Dans cette partie, nous étudierons le fichier [points.js](https://github.com/VicSev/ilogprojet/blob/master/html/scripts/points.js). Le fichier .html avec lequel il interagit est [index.html](https://github.com/VicSev/ilogprojet/blob/master/html/index.html).
 
+## Import du fichier
+
+Pour récupérer les données présentes dans le fichier importé, on utilise les fonctions suivantes:
+- **readDataFromFile()**: utilise un FileReader pour lire le fichier.
+- **tsvJSON(text)**: convertit du texte en objet javascript.
+
+> si l'on souhaite lire un fichier au format .csv, il suffit de changer les lignes suivantes:
+
+`var headers=lines[0].split(",");`
+
+`var currentline=lines[i].split(",");`
+
 ## Dimensionnement
 
 La fonction **createGraph(dataset)** va créer l'object svg destiné à afficher les points du dataset passé en paramètre:
@@ -89,7 +101,7 @@ La fonction **createGraph(dataset)** va créer l'object svg destiné à afficher
 3. Changer l'échelle des coordonnées des points de la dataset chargée (appel de la méthode **changeDatasetCoordinates(dataset, w, h)**. 
 4. Créer l'objet svg avec d3.js.
 
-Actuellement, le code considère que les coordonnées des points sont comprises entre -1 et 1. Il suffit de changer cette fonction pour adapter.
+Actuellement, le code considère que les coordonnées des points sont comprises entre -1 et 1. Il suffit de changer cette fonction pour adapter [voir doc](https://www.tutorialspoint.com/d3js/d3js_scales_api.htm).
 
 # Perspectives d'évolution
 
