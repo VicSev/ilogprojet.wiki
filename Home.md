@@ -1,32 +1,81 @@
 # **Welcome to the ilogprojet wiki!**
 
 Ce wiki présente le fonctionnement de notre projet ILOG 2019. Il s'agit du sujet 12 : **_visualisation de vecteurs de mots_**.
+Après avoir cité les pré-requis, une documentation utilisateur et technique sont fournies. On trouve à la fin des perspectives d'évolution.
 
 # Pré-requis
 
-importer la bibliothèque d3.js dans la projet
+Importer la bibliothèque [d3.js](https://github.com/VicSev/ilogprojet/blob/master/html/scripts/d3.js) dans la projet
+
+> Les fichiers [nv.d3.min.js](https://github.com/VicSev/ilogprojet/blob/master/html/scripts/nv.d3.min.js) et [tsne.js](https://github.com/VicSev/ilogprojet/blob/master/html/scripts/tsne.js) ne sont pas utilisés actuellement mais pourront l'être à des fins d'améliorations du projet.
 
 # Documentation utilisateur
 
+La documentation utilisateur présente le fonctionnement de l'application en passant par :
+- [le démarrage](https://github.com/VicSev/ilogprojet/wiki/Home/_edit#d%C3%A9marrage)
+- [la visualisation des données](https://github.com/VicSev/ilogprojet/wiki/Home/_edit#visualisation-des-donn%C3%A9es)
+- [la recherche des données](https://github.com/VicSev/ilogprojet/wiki/Home/_edit#recherche)
+
 ## Démarrage
 
+Voici comment se présente l'application au démarrage de celle-ci:
+
+![](https://github.com/VicSev/ilogprojet/blob/master/images/demarrage.PNG)
+
+Pour charger des données, il suffit d'importer un fichier tsv et d'appuyer sur le bouton **Load dataset**.
+
 ### Import du fichier
-- bouton parcourir
-- fichier tsv / format du fichier / dimensions
+
+Pour importer un fichier, il suffit de cliquer sur **parcourir** et d'aller chercher le fichier à charger.
+
+![](https://github.com/VicSev/ilogprojet/blob/master/images/parcourir.PNG)
+
+Le fichier est au format .tsv (Tab Separated Values). Dans notre exemple, il est composé de trois colonnes (en fait 4):
+1. la composante en x [-1,1],
+2. la composante en y [-1,1],
+3. le label du mot,
+4. (un espace, car la conversion en objet javascript ne se fait pas bien sur la dernière colonne).
+
+![](https://github.com/VicSev/ilogprojet/blob/master/images/fichierTSV.PNG)
+
+Dans notre exemple, les coordonnées des points dans le fichiers sont comprises dans l'intervalle [-1,1]. Nous verrons dans la documentation technique que l'on peut adapter le code si cela n'est pas le cas en pratique.
+> un nombre float s'écrit avec un point et non une virgule.
 
 ### Charger les données
 
-- affichage des points
-- resize
+Voici ce qu'il se passe après avoir cliqué sur **Load dataset** :
+
+![](https://github.com/VicSev/ilogprojet/blob/master/images/loadDataset.PNG)
+
+Les points s'affichent dans la zone prévue à cet effet. De plus, les dimensions du cadre s'adaptent en fonction de la taille de la fenêtre pour éviter les ascenseurs. 
 
 ## Visualisation des données
 
-### clic et passer la souris
+### Clic et passer la souris
 
-### tableau de caractéristiques
+Lorsque l'on passe la souris sur les points, le label du mot correspondant s'affiche à côté. Il disparaît lorsque la souris n'est plus sur lui.
+
+On peut cliquer sur un point pour le coloriser en bleu et afficher son label. Ces voisins les plus proches (ici fixé à 2) sont colorisés en orange. 
+
+![](https://github.com/VicSev/ilogprojet/blob/master/images/clic.PNG)
+
+### Tableau de caractéristiques
+
+Le tableau de caractéristiques présent à gauche de l'écran indique toutes les données du point sélectionné:
+- les coordonnées sur le graphique (recalculées),
+- le label,
+- les coordonnées initiales (celles du fichier .tsv),
+- le label des plus proches voisins dans l'ordre de proximité décroissante (du plus proche au plus éloigné),
+- les futures données (non présentes ici).
 
 ## Recherche
-- barre de recherche (pas sur Entrée)
+
+Il y a peu de points dans notre exemple. Mais en pratique, ils se comptent par milliers !
+Une barre de recherche permet de sélectionner directement le point voulu, toujours en indiquant ses proches voisins. 
+
+> Il faut cliquer sur le bouton **Search** (appuyer sur Entrée ne fonctionnera pas).
+
+![](https://github.com/VicSev/ilogprojet/blob/master/images/recherche.PNG)
 
 # Documentation technique
 
