@@ -103,6 +103,40 @@ La fonction **createGraph(dataset)** va créer l'object svg destiné à afficher
 
 Actuellement, le code considère que les coordonnées des points sont comprises entre -1 et 1. Il suffit de changer cette fonction pour adapter [voir doc](https://www.tutorialspoint.com/d3js/d3js_scales_api.htm).
 
+## Proches voisins
+
+Pour trouver et afficher les proches voisins, on utilise les méthodes suivantes:
+- **getNearest(d, limit)**: retrouve les proches voisins (limit étant le nombre de voisins),
+- **ColorizeNearest(tab)**: colorise en orange les points voisins,
+- **getDistanceEuclidienne(d1, d2)**: calcule la distance euclidienne entre les point d1 et d2.
+
+## Recherche
+
+Pour effectuer la recherche d'un mot en le tapant, on a besoin des méthodes suivantes:
+- **searchWord()**: sélectionne le mot recherché à partir de la barre de recherche (élément HTML),
+- **labelToData(label)**: récupère les données (x,y,label, etc.) à partir d'un label (String).
+
+## Clic et souris
+
+La bibliothèque D3.JS facilite l'interaction avec la souris. Il suffit de rentrer des fonctions en paramètres lors de la création de l'objet svg.
+
+```
+//Create SVG circle
+svg.selectAll("circle").data(dataset).enter()
+   .append("circle")
+   .attr(circleAttrs)
+   .on("click", handleMouseClick)
+   .on("mouseover", handleMouseOver)
+   .on("mouseout", handleMouseOut);
+```
+
+Soit les méthodes suivantes:
+- **handleMouseClick()**: action au clic (appel de selectWord()),
+- **handleMouseOver()**: action au passage de la souris,
+- **handleMouseOut()**: action à la sortie de la souris.
+
+- **selectWord()**: applique la colorisation et la mise à jour de l'affichage du tableau des caractériques.
+
 # Perspectives d'évolution
 
 - curseur pour ajuster le nombre de voisins,
