@@ -79,6 +79,18 @@ Une barre de recherche permet de sélectionner directement le point voulu, toujo
 
 # Documentation technique
 
+Dans cette partie, nous étudierons le fichier [points.js](https://github.com/VicSev/ilogprojet/blob/master/html/scripts/points.js). Le fichier .html avec lequel il interagit est [index.html](https://github.com/VicSev/ilogprojet/blob/master/html/index.html).
+
+## Dimensionnement
+
+La fonction **createGraph(dataset)** va créer l'object svg destiné à afficher les points du dataset passé en paramètre:
+1. Calcul des dimensions de l'objet svg en fonction de la taille de la fenêtre.
+2. Appliquer ces dimensions à la card (objet HTML) qui le contiendra.
+3. Changer l'échelle des coordonnées des points de la dataset chargée (appel de la méthode **changeDatasetCoordinates(dataset, w, h)**. 
+4. Créer l'objet svg avec d3.js.
+
+Actuellement, le code considère que les coordonnées des points sont comprises entre -1 et 1. Il suffit de changer cette fonction pour adapter.
+
 # Perspectives d'évolution
 
 - curseur pour ajuster le nombre de voisins,
