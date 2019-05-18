@@ -1,19 +1,16 @@
 # Wiki
 
-* Pré-requis
-
-* Documentation utilisateur
-
-  * Démarrage
-      * Import du fichier
-      * Charger les données
-  * Visualisation des données
-      * Clic et passer la souris
-      * Tableau de caractéristiques
-  * Recherche
-
-* Documentation technique
+* [Pré-requis](https://github.com/VicSev/ilogprojet/wiki#pr%C3%A9-requis)
+* [Documentation utilisateur](https://github.com/VicSev/ilogprojet/wiki#documentation-utilisateur)
+  * [Démarrage](https://github.com/VicSev/ilogprojet/wiki#d%C3%A9marrage)
+      * [Import du fichier](https://github.com/VicSev/ilogprojet/wiki#import-du-fichier)
+      * [Charger les données](https://github.com/VicSev/ilogprojet/wiki#charger-les-donn%C3%A9es)
+  * [Visualisation des données](https://github.com/VicSev/ilogprojet/wiki#visualisation-des-donn%C3%A9es)
+      * [Clic et passer la souris](https://github.com/VicSev/ilogprojet/wiki#clic-et-passer-la-souris)
+      * [Tableau de caractéristiques](https://github.com/VicSev/ilogprojet/wiki#tableau-de-caract%C3%A9ristiques)
+  * [Recherche](https://github.com/VicSev/ilogprojet/wiki#recherche)
+* [Documentation technique](https://github.com/VicSev/ilogprojet/wiki#documentation-technique)
 
 
 
-* Perspectives d'évolution
+* [Perspectives d'évolution](https://github.com/VicSev/ilogprojet/wiki#perspectives-d%C3%A9volution)
