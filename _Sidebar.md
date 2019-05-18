@@ -1,9 +1,19 @@
 # Wiki
 
-# Pré-requis
+Pré-requis
 
-# Documentation utilisateur
+Documentation utilisateur
 
-# Documentation technique
+    Démarrage
+        Import du fichier
+        Charger les données
+    Visualisation des données
+        Clic et passer la souris
+        Tableau de caractéristiques
+    Recherche
 
-# Perspectives d'évolution
+Documentation technique
+
+
+
+Perspectives d'évolution
